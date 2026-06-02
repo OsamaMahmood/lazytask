@@ -16,14 +16,14 @@ path = "src/main.rs"
 [dependencies]
 ratatui = "0.30"
 crossterm = "0.29"
-tokio = { version = "1.48", features = ["full"] }
+tokio = { version = "1.52", features = ["full"] }
 serde = { version = "1.0", features = ["derive"] }
-toml = "0.9"
+toml = "1.1"
 clap = { version = "4.5", features = ["derive"] }
 chrono = { version = "0.4", features = ["serde"] }
 anyhow = "1.0"
 dirs = "6.0"
-uuid = { version = "1.0", features = ["v4", "serde"] }
+uuid = { version = "1.23", features = ["v4", "serde"] }
 serde_json = "1.0"
 taskchampion = { version = "3", default-features = false, features = ["server-sync", "server-local", "storage", "bundled", "tls-webpki-roots"] }
 
